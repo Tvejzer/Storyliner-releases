@@ -1,6 +1,6 @@
 # The journal, the codex and interface text
 
-The **journal** is what the player reads about his quests; the **codex**, what he has learned about the world; **interface text**, the game's words outside the story — menus, the HUD, tutorials. You write all three in Storyliner, so every word of the game is in one place and checked the same way — ready to be translated the same way once translations come — and the journal and codex follow the story as it's played.
+The **journal** is what the player reads about their quests; the **codex**, what they have learned about the world; **interface text**, the game's words outside the story — menus, the HUD, tutorials. You write all three in Storyliner, so every word of the game is in one place and checked the same way — ready to be translated the same way once translations come — and the journal and codex follow the story as it's played.
 
 ![Adding Rebellion in Tallon to the journal from its right-click menu, then writing its first objective](images/journal-add.gif)
 
@@ -18,7 +18,7 @@ A journal quest is separate from its storyline, because what the player sees isn
 
 ![The Journal page at The Dragon of Zabolottya](images/journal-page.png)
 
-1. Choose *Project ▸ Journal…*. It opens as a tab.
+1. Choose *Project ▸ Journal*. It opens in a tab of its own, at the right end of the tabs; choose it again and that tab comes forward.
 2. On the left (**1**) is the list: the journal quests by category, each marked *follows* or *by hand*, then the codex by section. *+ Category*, on the page's toolbar, adds a heading the player reads, like *Contracts*: name it and click *Create*. Double-click a category to rename it; drag a quest onto another category to move it.
 3. Click a quest. At the top (**2**) are its title, its *Category* and its [code name](glossary.md#c), the name the game knows it by. Its title and description are **player-facing text**: words the player reads, each with its **line ID** — a permanent code of its own, so its translations and recordings can follow it once those come.
 4. Below are its objectives (**3**), in the order the player sees them, each with the Journal nodes that show, complete or fail it. Drag ⋮⋮ to reorder; click a node's place to go there.
@@ -43,20 +43,20 @@ On a quest that follows its storyline, *Finish the quest* and *Fail the quest* a
 
 ## Write codex pages
 
-![The Ealdorman's codex pages on his sheet](images/journal-codex.png)
+![The Ealdorman's codex pages on their sheet](images/journal-codex.png)
 
 The codex is pages of text on any **entity** — a character, a place, an item, a creature: anything in the Library. The entity's display name is the page's heading, and its kind is the codex's section.
 
 1. Open the entity's sheet and go to its *Codex* part. Once an entity has pages, it's also listed under *Codex* on the Journal page: click it there to open its sheet at its codex.
 2. Click *+ Page* and type what the player reads.
-3. Unlock it: with a Journal node set to *Unlock a codex page*, or with a condition under *Unlocked when* — with both, whichever comes first. A page stays unlocked once it is, so what the player knows grows as he learns more.
+3. Unlock it: with a Journal node set to *Unlock a codex page*, or with a condition under *Unlocked when* — with both, whichever comes first. A page stays unlocked once it is, so what the player knows grows as they learn more.
 4. Drag ⋮⋮ to change the order the player reads them in. A page nothing unlocks yet is marked *nothing unlocks this page yet*.
 
 ## Write interface text
 
 ![The Interface text page: Kill the Dragon's Main menu table](images/journal-interface-text.png)
 
-1. Choose *Project ▸ Interface text…*. It opens as a tab.
+1. Choose *Project ▸ Interface text*. It opens in a tab of its own, as the Journal page does.
 2. Click *+ Text table*: a table called *New text table* opens. Type its *Name* over that — *Main menu*, *HUD*, *Tutorials*. Once the Unreal plugin comes, each table will be one String Table there.
 3. Click *+ Row*. Type its **key** — the name the game asks for, *menu.new_game*: letters, digits, _ and ., different from every other key in the project, capitals or not — then its text. *Enter* in the last row's text adds another row.
 4. Click the row and, in the details, set *Longest*: the room the screen gives it, in letters. Past it, the count in the *Longest* column turns red.

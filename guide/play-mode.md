@@ -22,12 +22,12 @@ Play mode lets you walk your own quest, like playing a Twine story, with the rea
 
 ## Play from a node, a quest's start, or a character
 
-![The Play menu: Play, Play from here, Play from start of quest, Talk to a character…, Rewind one choice, Restart, Stop, World state… and Export a playable HTML file…](images/play-mode-menu.png)
+![The Play menu: Play, Play from here, Play from start of quest, Talk to a character, Rewind one choice, Restart, Stop, World state and Export a playable HTML file…](images/play-mode-menu.png)
 
 - **From a node:** select it on a [canvas](glossary.md#c), then press **Shift+F5**, or choose *Play ▸ Play from here (Shift+F5)*. It plays in the [placement](glossary.md#p) you opened that canvas through (its [breadcrumb](glossary.md#b)), with its storyline taken. With the play window open, **Play from the selected node — …** in the debug panel does the same.
 - **From a quest's start:** choose *Play ▸ Play from start of quest*, the quest, then one of its [entry pins](glossary.md#e). The quest is taken, and play starts from what that entry leads to.
-- **Talking to a character:** choose *Play ▸ Talk to a character…* and pick him, or click **▶ Play** on his sheet. You talk as the player would: an option that plays at once, or an [entry line](glossary.md#e), then his [wheel](glossary.md#w). A [generic character](glossary.md#g) — the guard, the trader — is one sheet for many NPCs (non-player characters: every guard in town), so Storyliner asks which one you mean: type a name or a number. Each NPC remembers his own conversations.
-- **In a world state:** choose *Play ▸ World state…* and pick one, or use *In a world state…* in the debug panel. See [Facts, conditions and world states](facts-and-conditions.md).
+- **Talking to a character:** choose *Play ▸ Talk to a character* and pick them, or click **▶ Play** on their sheet. You talk as the player would: an option that plays at once, or an [entry line](glossary.md#e), then their [wheel](glossary.md#w). A [generic character](glossary.md#g) — the guard, the trader — is one sheet for many NPCs (non-player characters: every guard in town), so Storyliner asks which one you mean: type a name or a number. Each NPC remembers their own conversations.
+- **In a world state:** choose *Play ▸ World state* and pick one, or use *In a world state…* in the debug panel. See [Facts, conditions and world states](facts-and-conditions.md).
 
 Each of these opens the play window, or brings it to the front, and starts there.
 
@@ -36,7 +36,7 @@ Each of these opens the play window, or brings it to the front, and starts there
 The **game panel**, on the left (1), does what the game would do:
 
 1. **Where the player is:** pick a place under *Go to…* to move there. Its arrival scenes play.
-2. **Here:** the characters here. Click **Talk** beside one, or pick a [one-liner](glossary.md#o) under *One-liner…*. For a generic character, pick which of his NPCs first, in the list beside his name. *Talk to anyone…* reaches any character, wherever he is.
+2. **Here:** the characters here. Click **Talk** beside one, or pick a [one-liner](glossary.md#o) under *One-liner…*. For a generic character, pick which of their NPCs first, in the list beside their name. *Talk to anyone…* reaches any character, wherever they are.
 3. **Scenes here:** the place's [scene list](glossary.md#s) as the game reads it. A *when used* scene is a button: click it to use it.
 4. **Waiting:** every [*Wait for trigger*](glossary.md#w) node that's waiting. Set the facts the game would write first, then click its **Fire …** button, which names the [trigger](glossary.md#t), to fire it.
 5. **Quests:** the quests available or taken, and what each is waiting for. Click one to see only its lines in the story; click it again for everything.
@@ -51,7 +51,7 @@ The **debug panel** (3 in the first picture) changes anything at any moment, and
 
 1. Click **◂ Back** to step back one action, **Forward ▸** to step forward again (1). The world goes back and forward with it. In the play window, **Alt+←** and **Alt+→** do the same.
 2. Click **Rewind one choice** to go back to just before the last option picked.
-3. Click **Restart** to begin again from where this run began. Once anything has been played, it asks first.
+3. Click **Restart** to begin again from where this run began. Once anything has been played, it asks first: **Enter** restarts, **Escape** keeps the run.
 4. Set any fact, [phase](glossary.md#p), quest state, [reputation](glossary.md#r) or [field](glossary.md#f) that changes during play. A quest's state set here does what that change does in the story (3).
 5. Read the **Log** at the bottom: what the run noted. Errors are in red. Click a row that names a node to see that node in the editor.
 
@@ -78,6 +78,7 @@ The file holds the project as it is in the editor at that moment, unsaved change
 | Key | Does |
 |---|---|
 | **Space**, **Enter** | The next line, or go on |
+| **Enter**, **Escape** in a question such as *Restart?* | Enter answers with the button on the right, Escape cancels. Then **Space** reads on |
 | **Alt+←**, **Alt+→** | Back and forward one action |
 | Mouse back and forward buttons | Back and forward one action |
 | **F5** | Play: picks up the run, or starts a game |
@@ -92,7 +93,7 @@ In the browser, the play window is a pop-up, and a browser may block it. Then St
 
 1. Click the blocked pop-up icon at the right end of the address bar.
 2. Choose *Always allow pop-ups and redirects from* this page, then **Done**.
-3. Click **OK** in Storyliner's message, then press **F5** again.
+3. Click **Close** in Storyliner's message, then press **F5** again.
 
 The desktop app never blocks it.
 

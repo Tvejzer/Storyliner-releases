@@ -8,7 +8,7 @@ This page says what Storyliner keeps on disk and where, which settings belong to
 
 A project is a folder. Inside it:
 
-- **The project file** — *Rebellion in Tallon.quest*, say. It holds the whole project: every storyline, situation, line, character, fact and setting, and where you put each node. It's the file you save, and the one your version control keeps — the tool your team shares files through and keeps their history in, such as Diversion.
+- **The project file** — *Rebellion in Tallon.quest*, say. It holds the whole project: every storyline, situation, line, character, fact and setting, and where you put each node. It's the file you save, and the one your version control keeps — the tool your team shares files through and keeps their history in, such as git.
 - **translations** — one file per translation language, when there are any. Translating comes in a later version.
 - **resources** — pictures, such as portraits. They are never copied into the project file; the project points at them.
 - **import** — what importing left: the report on each outline you imported, and the mapping file that lists the old IDs beside the new. See [Importing](importing.md).
@@ -57,7 +57,7 @@ These are yours too, set in the menus: *View ▸ Minimap*, *View ▸ Highlight p
 
 ## Keyboard shortcuts
 
-![Help ▸ Keyboard shortcuts: the main shortcuts in one list](images/files-and-settings-shortcuts.png)
+![Help ▸ Keyboard shortcuts: the main shortcuts in one list, which scrolls](images/files-and-settings-shortcuts.png)
 
 *Help ▸ Keyboard shortcuts* lists the main ones. The tables below have the rest too, by where you use them. A menu item with a shortcut shows it beside its name.
 
@@ -72,35 +72,41 @@ These are yours too, set in the menus: *View ▸ Minimap*, *View ▸ Highlight p
 | *Ctrl+F* | Find (*Edit ▸ Find…*): the bottom panel opens on *Search* |
 | *F5* | Play (*Play ▸ Play*): play mode's window opens, or comes to the front |
 | *Shift+F5* | Play from the selected node (*Play ▸ Play from here*) |
-| *Alt+←* / *Alt+→* | Go back / Go forward (*View ▸ Go back*, *View ▸ Go forward*) |
+| *Alt+←* / *Alt+→* | Go back / Go forward (*View ▸ Go back*, *View ▸ Go forward*) — from a text box too: what you typed is kept |
 | The mouse's back and forward buttons | Go back / Go forward |
-| *Escape* | Close a right-click menu, or a window such as *Editor settings*; clear the selection |
+| *Escape* | Close only what's on top — a tooltip first, then the list beside a menu, the menu, or a dialog such as *Editor settings*. With nothing open, clear the selection |
 
 ### On a canvas
 
 | Keys | What they do |
 |---|---|
-| *Ctrl+C*, *Ctrl+X*, *Ctrl+V* | Copy, cut, paste |
-| *Ctrl+D* | Duplicate |
+| *Ctrl+C*, *Ctrl+X*, *Ctrl+V* | Copy, cut, paste — but with words highlighted, such as an ID in the details panel, *Ctrl+C* copies those words |
+| *Ctrl+D* | Duplicate: a copy below and to the right of the original |
 | *Delete* or *Backspace* | Delete what's selected |
 | *Ctrl+A* | Select everything on the canvas |
 | *Ctrl+G* | Group the selection in a section |
 | *Ctrl+Shift+G* | Ungroup a section |
 | *Shift+click* | Add to the selection, or take out of it |
+| *←* *→* *↑* *↓* | With a node clicked or a box drawn: move what's selected, 5 px a press — 20 px with *Shift*. Presses less than a second apart are one undo step |
 | Drag on empty canvas | Draw a selection box |
 | Drag with the right or middle button, or *Space*+drag | Move the canvas |
 | Mouse wheel | Zoom (a mouse); on a touchpad, two fingers move and a pinch zooms |
 | Double-click a situation or dialogue | Open it |
 | *Ctrl+double-click* | Open it in a new tab |
-| Double-click empty canvas outside the frame | Go up one level |
-| Double-click a name, a line, a check… | Edit it on the canvas |
+| Double-click empty canvas outside the frame | Go up one level: what you came out of is selected, and in view |
+| Double-click a name, a check… | Edit it on the canvas |
+| Double-click anywhere on a line | Write its text, the caret where you clicked; *Ctrl+A* selects it all |
 | Double-click the name above the frame | Rename what you're in |
-| Drag from a pin to a pin | Draw an arrow |
-| Drag from a pin to empty canvas | Pick a node from the menu that opens: it's added already connected |
-| *Alt+click* an arrow | Break it |
-| *Alt+click* a pin | Break every arrow on it |
-| *Ctrl+drag* from a pin | Move its arrows to another pin |
+| Drag from a pin — or near it, where the pointer is a cross — to a pin, or anywhere on a node with one way in | Draw an arrow |
+| Drag from a pin to empty canvas | Pick a node from the menu that opens: it's added already connected. Inside a dialogue *Line* is lit, so *Enter*, or a click right where you let go, takes it |
+| Click a pin | Select its node — a click never draws an arrow |
+| *Alt+click* an arrow | Break it — near a pin too: only that arrow |
+| *Alt+click* a pin, on the dot itself | Break every arrow on it |
+| *Ctrl+drag* from a pin | Move its arrows to another pin — from a way in, onto anywhere on a node with one way in too |
+| Click **⤢** | Fit the nodes to the view |
+| Click the zoom figure between **+** and **−** | Back to 100%, where every canvas opens |
 | Drag a toolbar button onto the canvas, or onto an arrow | Add that node there, or put it into the arrow |
+| Drag a situation from the left panel — its row (S) in the *Project* tree, or in *Situations* — onto a storyline's or a situation's canvas | Place it there |
 | Drag a section by its name | Move it, with everything in it |
 | *Alt+click* a comment's link line | Remove that link |
 
@@ -109,9 +115,11 @@ These are yours too, set in the menus: *View ▸ Minimap*, *View ▸ Highlight p
 | Keys | What they do |
 |---|---|
 | Click in the left panel | Open it here — or in a new tab, when this tab shows another kind of thing |
+| *Project ▸ Templates*, *Journal*, *Interface text*, or a page in the *Tools* menu — *Coverage grid*… | Open it in a tab of its own, at the right end of the tabs; chosen again, its tab comes forward |
 | *Ctrl+click* — in the left panel, the [breadcrumb](glossary.md#b), search results, *Used by*, the problems list | Open it in a new tab |
 | Double-click a storyline on the project map | Open it; *Ctrl+double-click* in a new tab |
 | *Delete* on the project map | Delete the selected storyline, after asking |
+| *←* *→* *↑* *↓* on the project map | Move the selected storyline's box, as dragging it does |
 | *Delete* on a sheet or a list | Delete the selected row — an entry line, a one-liner, an engine event — after asking; a fact is retired instead |
 | Double-click a [ghost](glossary.md#g) beside a [frame](glossary.md#f)'s pin | Go to what's on the other side of that door; *Ctrl+click* opens it in a new tab |
 
@@ -122,8 +130,10 @@ Most text boxes in the details panel keep your words as you type them. These key
 | Keys | What they do |
 |---|---|
 | *Enter* | Keep what you typed |
-| *Escape* | Leave it as it was — with suggestions showing, the first *Escape* only closes them |
+| *Ctrl+Enter*, in a line's words — on the canvas or in the details panel | Keep them and start the next line, said by the other one in the talk (see [Writing dialogue](dialogue.md)) |
+| *Escape* | Leave it as it was — with a tooltip or suggestions showing, the first *Escape* only closes them |
 | *Shift+Enter* | A new line, in words on the canvas that can have several — a line's, say |
+| *Tab* / *Shift+Tab*, in an option's name on a Choice or a Hub | Keep it and write the next option's name / the one before |
 | *↑* / *↓* | Move through the suggestions |
 | *Tab* or *Enter* | Take the suggestion |
 | *Ctrl+Enter* | Keep a list of [assignments](glossary.md#a) — an Execution's — where *Enter* starts a new one |
@@ -132,17 +142,39 @@ Most text boxes in the details panel keep your words as you type them. These key
 
 | Keys | What they do |
 |---|---|
-| *Enter* | Go to the next result |
-| *Shift+Enter* | Go to the result before |
+| *Enter* | Go to the next result down the list — from the one you last went to, by a key or a click — and round to the top after the last |
+| *Shift+Enter* | Go to the result before, up the list |
 | *Escape* | Close the search, and the bottom panel with it |
 
 ### In a dialog
 
+A dialog opens with the keyboard in it: in its first box, on its first choice, or else on its main button, ringed in blue so you can see it. While the main button is greyed — *File ▸ Open an autosave…* while it reads the list — the keyboard waits in the dialog itself, and *Enter* presses the button once it's live. The main button is the one on the right, with *Cancel*, if there is one, just left of it. In most questions that delete, the main button is the red one, so *Enter* deletes; *Ctrl+Z* brings it back. A question whose answer can't be undone has no main button: *Replace*, over a layout saved under the same name, and *Save mine over them*, over files changed outside Storyliner. The keyboard waits in the dialog and *Enter* presses nothing until *Tab* puts it on a button — *Cancel* first, the red one on its right; *Escape* cancels. *Delete the list …?* asks where its facts go instead, and opens on the first list it offers: *Enter* moves them there and deletes the list — *Ctrl+Z* brings that back too.
+
 | Keys | What they do |
 |---|---|
-| *Enter*, in its box | The button that's highlighted |
-| *Escape*, in its box | Close it, changing nothing |
+| *Enter* | Press the main button, wherever the keyboard is in the dialog — in a question with none, nothing until *Tab* is on a button |
+| *Enter*, on another button | Press that button — *Tab* takes the keyboard to it |
+| *Enter*, in a box of several lines | A new line; *Ctrl+Enter* presses the main button |
+| *Escape* | Cancel — or close a dialog that only tells you something. Only the dialog on top closes: from *Save layout*, opened in *Editor settings*, you're back in *Editor settings* |
+| *Tab* / *Shift+Tab* | Move between its boxes and buttons, staying inside it |
+| *↑* / *↓* | Move through a question's choices |
 | A click outside it | Close it, changing nothing |
+
+As a dialog closes, the keyboard goes back where it was — but never onto a button in play mode's window, so *Space* goes on with the story there.
+
+### In a menu
+
+While a menu is open — one from the menu bar, a right-click menu, a toolbar button's ▾ list — the keys are its: nothing behind it moves, and no other shortcut works until it closes.
+
+| Keys | What they do |
+|---|---|
+| *↓* / *↑* | Light the next item / the one before — greyed items are skipped, and after the last comes the first again |
+| *→* | Open the list beside the lit item, its first item lit; in a menu of the menu bar, on an item with no list, go to the next menu |
+| *←* | Go back from a list beside to its menu; in a menu of the menu bar, go to the menu before |
+| *Enter* | Pick the lit item — or open its list |
+| An item's first letter | In the menu a dropped arrow opens: light the next item starting with it — *C* for *Choice* |
+| *Escape* | Close what's on top: a tooltip, then the list beside, then the menu. What's selected stays selected |
+| Point at another menu's name, with one of the menu bar's open | Open that menu |
 
 ### In play mode's window
 
@@ -159,8 +191,8 @@ Most text boxes in the details panel keep your words as you type them. These key
 
 - **Your own shortcuts and themes** come after version 1.0.
 - **Editor settings live** in Storyliner's own folder in your user profile. In the browser version, the browser keeps them.
-- **Diversion and other version control:** keep the project file and the *translations*, *resources* and *import* folders; leave *.storyliner* out.
-- **The Help menu:** *Help ▸ About Storyliner* says your version and what changed in it. *Help ▸ Guide* opens this guide in your browser — the copy kept with your version's release, so it matches the app you have (the browser build opens the newest).
+- **git and other version control:** keep the project file and the *translations*, *resources* and *import* folders; leave *.storyliner* out.
+- **The Help menu:** *Help ▸ About Storyliner* says your version and what changed in it. *Help ▸ Guide* opens this guide in your browser — the copy kept with your version's release, so it matches the app you have. A copy that didn't come from a release — one downloaded between releases — opens the newest guide, as the browser version does.
 
 ---
 ← [Importing](importing.md) · [Guide home](README.md) · [Glossary](glossary.md) →

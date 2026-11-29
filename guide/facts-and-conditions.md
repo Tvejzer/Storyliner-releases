@@ -10,7 +10,7 @@ A fact is something the story remembers, under a name: *knows_about_sister* (yes
 
 1. Open the **Facts** tab of the left panel.
 2. Click a list to open it as a page. Click **+** beside **Fact lists** to make a new list of your own — *mood*, *knowledge*, *village*.
-3. On the list's page, click **+ New fact**. Type its **Code name** — the name conditions and the game use, in English letters, digits and underscores — and click **Create**. The new fact is selected; give it a **Display name** in the details if you like.
+3. On the list's page, click **+ New fact**. Type its **Code name** — the name conditions and the game use, in English letters, digits and underscores — and press **Enter**, or click **Create**. The new fact is selected; give it a **Display name** in the details if you like.
 4. Pick its **Type** in the details: **Yes/no** or **Number**. Storyliner works out by itself whether a number is whole or decimal, from the values you give it.
 5. Pick what it **Starts as**. Tick **The game writes it too** for a fact the game sets — then the [validator](glossary.md#v), Storyliner's checks, won't report it as read but never written.
 
@@ -62,16 +62,18 @@ An Execution node can't change a quest's state or start a phase: Quest nodes and
 
 1. Turn on *View ▸ Phase view* — the canvas shown as the story would read in the world you set (more in [Phases](phases.md)). A **World state** tab opens beside **Details**, and a strip above the canvas says what's set (1).
 2. Under **Facts — only the ones you set**, add facts with **+ Add a fact…** and set them (3) — or type them in **Type to set — written as in a condition**. Everything you don't list keeps its starting value.
-3. Under **Named world states** (2), click **Save as…** and give it a name — *Act two, at war, winter*.
+3. Under **Named world states** (2), click **Save as…**, give it a name — *Act two, at war, winter* — and press **Enter**, or click **Save it**.
 4. Pick it again from the list whenever you like. **Rename…** and **Delete…** are under it. Change something after picking one, and **Keep this world as “…”** saves the change into it.
 
-Named world states are kept in the project, for the whole team. Picking one only changes what you see. You can also start [play mode](glossary.md#p) in one — *Play ▸ World state…* — or pick one in the coverage grid and the phase diff (see [Phases](phases.md)). The validator looks in each one, as well as at the start, for characters with nothing to say during some phase.
+Named world states are kept in the project, for the whole team. Picking one only changes what you see. You can also start [play mode](glossary.md#p) in one — *Play ▸ World state* — or pick one in the coverage grid and the phase diff (see [Phases](phases.md)). The validator looks in each one, as well as at the start, for characters with nothing to say during some phase.
 
 ## Details and tips
 
-- **What uses a fact.** In a fact's details, **Used by ›** lists every place that reads or sets it; **Fact view ›** shows them all on one page. Double-click a fact in the Facts tab for its fact view.
-- **Renaming is safe.** Everything points at a fact by a hidden ID, so a new code name changes nothing that uses it. Moving a fact to another list is safe too: drag it onto the list in the Facts tab, or pick another **List** in its details. Quest facts stay with their quest.
+- **What uses a fact.** In a fact's details, **Used by ›** lists every place it's *set in* and *read in*; **Open as a page ›** shows them all on one page. Double-click a fact in the Facts tab for its fact view. Under them, **Used by — N** counts those places by kind. A place is one thing that uses the fact — a condition, an assignment — and a condition that names it twice is still one place. N is the same number everywhere: the list's **Used** column and Used by show it too.
+- **From a node to its facts.** A Condition node's details list **Facts it reads:** under its check, and an Execution node's **Facts it sets:** under its assignments — each fact a link to its Used by. Right-clicking either node offers the same for up to four of them, as **Used by: …** with each fact's name; the rest are in its details.
+- **Renaming is safe.** Everything points at a fact by a hidden ID — **Show ID** at the foot of the details panel shows it — so a new code name changes nothing that uses it. Moving a fact to another list is safe too: drag it onto the list in the Facts tab, or pick another **List** in its details. Quest facts stay with their quest.
 - **Deleting retires.** **Retire** moves a fact to its list's *Retired* section: nothing new can use it, and old game saves still recognise it. In that section, tick retired facts and click **Restore** to bring them back. Once no old saves matter, **Empty the retired section…** deletes them for good — or *Project ▸ Empty retired facts…* empties every list's at once.
+- **Slips are caught as you type.** While you're typing a name and a suggestion fits it, nothing is marked wrong: the suggestions come first, and the note and *Create fact* wait until nothing fits what you've typed, or you pause. A word a letter or two from *true*, *false*, a quest's state, a fact that exists or a character's name — *tru*, *war_startd*, *Lanse.mood* — offers **Did you mean …?** first: click it to put the name in. *Create fact* is below it.
 - **Mistakes never block you.** A condition that isn't finished, or names something unknown, is kept exactly as typed and underlined, with a note saying what's wrong. It counts as false until it's fixed, and the problems list shows it.
 - **Numbers in a Condition node.** A check that gives a number, such as *rumours_heard*, gets an output per value you add with **+ Add a value**, plus **Otherwise** for any other value.
 - **Decimals** are best compared with **<** and **>**: the validator warns about **==** on a decimal number.

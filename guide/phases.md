@@ -62,7 +62,7 @@ Putting a node in or out of a box changes only the layout, never the flow:
 
 ![The Head Nurse's one-liners: one only during Day 1, the other only during Day 2](images/phases-chips.png)
 
-On a [sheet](glossary.md#s), many things can be **only during** some phases and **not during** others: a character's own dialogues, the options *Add dialogue to* nodes put on his wheel, his [entry lines](glossary.md#e), [one-liners](glossary.md#o) and [pools](glossary.md#p), and a location's scenes.
+On a [sheet](glossary.md#s), many things can be **only during** some phases and **not during** others: a character's own dialogues, the options *Add dialogue to* nodes put on their wheel, their [entry lines](glossary.md#e), [one-liners](glossary.md#o) and [pools](glossary.md#p), and a location's scenes.
 
 1. Open the character's or location's sheet.
 2. Find the item, and click *+ phase* beside its condition.
@@ -78,7 +78,7 @@ Drag a phase onto a line, or onto its [variants](glossary.md#v), to add a varian
 1. Choose *View ▸ Phase view*. A *PHASE VIEW* strip shows over the canvas, and the details panel opens on its *World state* tab.
 2. Pick which phase is on in each track — and, if you like, facts, numbers and quest states.
 3. Every line reads as it would then. Options, outputs and branches that this world rules out fade, and so does anything reached only through them.
-4. To keep this world for the whole team, click *Save as…* under *Named world states* — see [Facts, conditions and world states](facts-and-conditions.md). You can pick it again here, in the coverage grid, in the phase diff, and to start [play mode](glossary.md#p) in (*Play ▸ World state…*).
+4. To keep this world for the whole team, click *Save as…* under *Named world states* — see [Facts, conditions and world states](facts-and-conditions.md). You can pick it again here, in the coverage grid, in the phase diff, and to start [play mode](glossary.md#p) in (*Play ▸ World state*).
 5. Click *Turn off* on the strip, or choose *View ▸ Phase view* again.
 
 The phase view is a way of looking: it changes nothing in the project.
@@ -95,11 +95,15 @@ The phase view is a way of looking: it changes nothing in the project.
 
 A line *reacts* to a phase when one of its variants' labels names the phase, or when its *Phaseless* box is ticked (it always says its text). Nothing changes until you type.
 
+- **A new line, made while you write for a phase** — with the toolbar's *Line*, the *Insert* menu, or the menu a dropped arrow opens — opens what it says in that phase on the canvas, ready to type.
+- **In the phase view without writing for a phase,** a new line opens nothing: it's made and selected, with the keyboard on it — there the phase view only shows how lines read, and a double-click doesn't open a line's text either. To write, choose *View ▸ Write for a phase*, or turn the phase view off.
+- **Turn the phase view off while you write** — *Turn off* on its strip — and lines show their own text again: a double-click on one, anywhere on its box, opens its own text, not the phase's.
+
 ## The coverage grid
 
 ![The coverage grid of The Fallen Leaves: the Head Nurse has a one-liner on offer in each day](images/phases-coverage.png)
 
-1. Choose *Tools ▸ Coverage grid*.
+1. Choose *Tools ▸ Coverage grid*. It opens in a tab of its own, at the right end of the tabs; choose it again and that tab comes forward.
 2. Pick *Characters and locations* or *Storylines* for the rows. The phases are the columns, by track.
 3. Each cell counts what reacts in that phase: variants written for it · entry lines · one-liners · wheel options on offer. Red means nothing is on offer then.
 4. *starting from* picks a named world state instead of the starting values.
@@ -111,7 +115,7 @@ In The Fallen Leaves everyone speaks inside situations, so the grid is all red b
 
 ![The phase diff: the Head Nurse, Day 1 against Day 2](images/phases-diff.png)
 
-1. Choose *Tools ▸ Phase diff*.
+1. Choose *Tools ▸ Phase diff*. It opens in a tab of its own too; choose it again and that tab comes forward, with whatever you picked there.
 2. Pick what to compare (**1**): a storyline, a situation or a character.
 3. Pick the two phases (**2**); ⇄ swaps them. *starting from* picks a named world state instead of the starting values.
 4. Only what differs is listed. Click a row to go there.

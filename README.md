@@ -20,5 +20,5 @@ mode and the rest. In the app, *Help ▸ Guide* opens it — the guide of the ve
   bar offers *Update to …* — nothing is downloaded until you click it. The Linux AppImage doesn't update itself:
   download the newer one.
 - **The guide** (`guide/`) and the import kit's guides (`import/`) are copied here from Storyliner's own
-  repository with each release — this is the guide of 0.4.5, the newest; each release's tag holds the guide
+  repository with each release — this is the guide of 0.4.6, the newest; each release's tag holds the guide
   of its own version.

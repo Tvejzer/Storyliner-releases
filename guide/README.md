@@ -11,15 +11,16 @@ articy:draft.
 This guide describes the version of Storyliner it comes with, and only what's built. It's public — anyone
 can read it, no GitHub account needed: it's kept with Storyliner's releases, at
 [github.com/Tvejzer/Storyliner-releases](https://github.com/Tvejzer/Storyliner-releases), a copy with each
-release. In the app, *Help ▸ Guide* opens the guide of the version you have.
+release. In the app, *Help ▸ Guide* opens the guide of the version you have — or, in a copy that didn't come from a
+release (one downloaded between releases), the newest guide.
 Each page explains its words as they come up; any it doesn't explain are in the [Glossary](glossary.md).
 
 ## The pages
 
 1. [Getting started](getting-started.md) — install and update Storyliner, open a test project, find your way round the window, save, and undo.
 2. [The project and the project map](project-and-map.md) — what a project holds, and the map of all its storylines at once.
-3. [Canvases, nodes and wires](canvases.md) — make nodes, connect them, select, group into sections, comment, copy and paste, rearrange.
-4. [Writing dialogue](dialogue.md) — lines and who says them, choices and hubs, lines that change with the world, menu text, timing, markup and game values.
+3. [Canvases, nodes and wires](canvases.md) — move round and zoom, make nodes and where they land, connect them, select, group into sections, comment, copy and paste, rearrange.
+4. [Writing dialogue](dialogue.md) — lines and who says them, a whole talk written from the keyboard, choices and hubs, lines that change with the world, menu text, timing, markup and game values.
 5. [Characters](characters.md) — a character's sheet, the wheel of things to talk about, entry lines, one-liners, generic NPCs and pools.
 6. [Facts, conditions and world states](facts-and-conditions.md) — what the game remembers, how a line or an option depends on it, and saved starting points.
 7. [Quests, events and triggers](quests-and-events.md) — quests and their states, what the story tells the engine, and what the engine tells the story.

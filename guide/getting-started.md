@@ -17,10 +17,10 @@ This page gets Storyliner onto your PC and walks you round its window. It also c
 
 Storyliner never updates by itself. When it starts, it looks to see whether a newer version is out, and downloads nothing.
 
-![The status bar's Update to 0.4.6 button, outlined](images/getting-started-update.png)
+![The status bar's Update to … button, naming the newer version, outlined](images/getting-started-update.png)
 
-1. If there is a newer version, the right end of the status bar shows a button, for example *Update to 0.4.6*.
-2. Click it when it suits you. The button says *Downloading 0.4.6…* with how far it has got, then *Installing 0.4.6…*.
+1. If there is a newer version, the right end of the status bar shows a button, for example *Update to 0.4.7*.
+2. Click it when it suits you. The button says *Downloading 0.4.7…* with how far it has got, then *Installing 0.4.7…*.
 3. If you have unsaved changes, Storyliner asks about them, as it does when you close it. *Cancel* stops the update, and the button stays.
 4. The new version installs over the old one and starts again on the projects you had open.
 
@@ -45,13 +45,15 @@ To start your own project, choose *File ▸ New project…*, pick an empty folde
 The numbers match the picture at the top of this page.
 
 1. **The left panel.** Its top half has *Project* — every storyline and what's placed in it — and *Library* — the characters, locations and other things of the world. Its bottom half has *Situations* — every [situation](glossary.md#s), one scene of the story, in the project — and *Facts* — what the game remembers. Click something to open it. *Ctrl+click* opens it in a new tab.
-2. **The tabs and the canvas.** Each storyline, situation, dialogue, character sheet or list you open shows in a tab. The **+** at the far left opens the project map, every storyline at once: see [The project and the project map](project-and-map.md). Under the tabs, the breadcrumb — the path from the project down, such as *Rebellion in Tallon › The celebration* — shows where you are; click a step in it to go back up to it. The ← and → buttons at its left go back and forward, like a browser's. The canvas below is where you build the story out of [nodes](glossary.md#n) joined by arrows: see [Canvases, nodes and wires](canvases.md).
-3. **The details panel.** It shows and edits whatever you've selected: a node, an arrow, a placed situation, or the canvas you're in when nothing is selected.
+2. **The tabs and the canvas.** Each storyline, situation, dialogue, character sheet or list you open shows in a tab. *Templates*, *Journal* and *Interface text* from the *Project* menu, and every page in the *Tools* menu — *Coverage grid* and the rest — open in a tab of their own, at the right end of the tabs; choose one again and its tab comes forward. Each tab comes back as you left it: a canvas where you were looking, a page as far as you'd scrolled it. When more tabs are open than fit, the one you're on stays in sight: roll the mouse wheel over the tabs to slide them — an end fades where more tabs lie beyond it. The **+** at the far left opens the project map, every storyline at once: see [The project and the project map](project-and-map.md). Under the tabs, the breadcrumb — the path from the project down, such as *Rebellion in Tallon › The celebration* — shows where you are; click a step in it to go back up to it. Each tab of a canvas and each step of the path starts with the tree's letter — **M** the project map, **Q** a storyline, **S** a situation, **D** a dialogue — so two of one name, such as the project map and a quest named like the project, are told apart; point at a letter for what it means. A name too long for its tab or its row shows whole when you point at it. The ← and → buttons at its left go back and forward, like a browser's — so do *Alt+←* and *Alt+→*. The canvas below is where you build the story out of [nodes](glossary.md#n) joined by arrows: see [Canvases, nodes and wires](canvases.md). Every canvas opens at 100%, the size you read and write at; the figure at its bottom left, between **+** and **−**, says how big it's drawn, and a click on it brings back 100%. To write a talk, type a line's words and press *Ctrl+Enter*: the next line starts, said by the other one in the talk — see [Writing dialogue](dialogue.md).
+3. **The details panel.** It shows and edits whatever you've selected: a node, an arrow, a placed situation, a row on a page, or the canvas you're in when nothing is selected. *Show ID* at its foot shows the permanent [ID](glossary.md#i) of what's selected, for when you need to copy it.
 4. **The bottom panel.** It stays a thin strip until you click one of its tabs: *Search*, *Problems* or *Used by*. Then it springs up. The **▾** at its right end folds it again.
-5. **The canvas toolbar.** Buttons to add the nodes this canvas can hold, *Comments: all shown ▾*, *▶ Play*, and how many problems the project has. Each node button is outlined in the colour of the node it makes.
-6. **The status bar.** Whether you have unsaved changes, when it last autosaved, the number of problems, the project's language, and what *Undo* would take back.
+5. **The canvas toolbar.** Buttons to add the nodes this canvas can hold, *Comments: all shown ▾*, *▶ Play*, and how many problems the project has. A button that makes one kind of node is named as that node — *Condition*, *Break hub*, and inside a dialogue *Remove dialogue from*; one with ▾ lists a few to pick from, such as *Engine ▾*. Each node button is outlined in the colour of the node it makes.
+6. **The status bar.** Whether you have unsaved changes — and, while you do, when a safety copy of them was last kept — or when you last saved, the number of problems, the project's language, and what *Undo* would take back.
 
-Above it all is the menu bar: *File*, *Edit*, *View*, *Insert*, *Project*, *Tools*, *Play* and *Help*. Point at any button, menu item or field and wait a moment: a tooltip says what it does, and its shortcut if it has one.
+Above it all is the menu bar: *File*, *Edit*, *View*, *Insert*, *Project*, *Tools*, *Play* and *Help*. Click a name to open its menu; while one is open, point at another name to open that one. A list beside a menu item (▸) stays open while you move the mouse to it, even on a slant. Menus answer the keyboard too: *↑* and *↓* walk a menu, *→* opens the list beside an item, *Enter* picks and *Escape* closes.
+
+Point at any button, menu item or field and wait a moment: a tooltip says what it does, and its shortcut if it has one. A tooltip comes only from pointing: when a menu or a dialog closes under a resting mouse, none pops up until you move it.
 
 You can move the panels. Drag a panel by its title (*Project panel*, *Details panel*, *Bottom panel*) to the left, right or bottom edge to dock it there, or drag its edge to resize it. Click **▁** at the right of the left panel's or the details panel's title to fold it to a strip; click the strip to open it again. *View ▸ Layout* shows or hides each panel and saves layouts by name.
 
@@ -62,14 +64,14 @@ Storyliner never saves by itself. Your project changes on disk only when you sav
 1. Choose *File ▸ Save*, or press *Ctrl+S*.
 2. The status bar changes from *● Unsaved changes* to *Saved* and the time.
 
-The window's title says *● unsaved changes* too. If you close Storyliner, or open another project, with changes not saved, it asks first: *Save*, *Don't save* or *Cancel*. If you undo back to exactly what you saved, it counts as saved again.
+The window's title says *● unsaved changes* too. If you close Storyliner, or open another project, with changes not saved, it asks first: *Don't save*, *Cancel* or *Save*. The keyboard is on *Save*, on the right, so *Enter* saves; *Escape* cancels. If you undo back to exactly what you saved, it counts as saved again.
 
 ## Autosaves and recovery
 
 Autosaves are a safety net. They are never your project.
 
 - Every 10 minutes, if you have unsaved changes, Storyliner writes a full copy of the project into the *.storyliner/autosave* folder beside it. It keeps the 5 newest. You can change both numbers in *File ▸ Editor settings…*.
-- If Storyliner closed unexpectedly, the next time you open the project it asks *Recover unsaved work?* and lists the autosaves with the changes that were never saved. *Restore autosave* opens it; *Open the saved file* opens the project as it was last saved. It also warns you if the saved file has changed since — after a pull from Diversion, say.
+- If Storyliner closed unexpectedly, the next time you open the project it asks *Recover unsaved work?* and lists the autosaves with the changes that were never saved. *Restore autosave* opens it; *Open the saved file* opens the project as it was last saved. It also warns you if the saved file has changed since — after a git pull, say.
 - A restored autosave opens as unsaved changes. Nothing is written to your project until you save. A banner says so, with a *Save now* button.
 
 ![File ▸ Open an autosave…, listing an autosave made a moment ago with its one change](images/getting-started-autosave.png)
@@ -96,9 +98,10 @@ To open any autosave by hand:
 ## Details and tips
 
 - **The same project open twice** — in two windows, say — is noticed. The second one opens read-only, and the status bar says *read-only*.
-- **The file changed on disk** — pulled from Diversion, or edited elsewhere. If you have nothing unsaved, Storyliner reloads it, keeps what you had open, and says so in a banner. Undo starts afresh from the new file. If you do have unsaved changes, a banner asks: *Keep mine* or *Take the new file*. The one you don't keep is saved as a copy in *.storyliner/autosave*, so neither is lost.
+- **The file changed on disk** — by a git pull, or edited elsewhere. If you have nothing unsaved, Storyliner reloads it, keeps what you had open, and says so in a banner. Undo starts afresh from the new file. If you do have unsaved changes, a banner asks: *Keep mine* or *Take the new file*. The one you don't keep is saved as a copy in *.storyliner/autosave*, so neither is lost. Save while the file on disk has changed and Storyliner asks first, *The file changed on disk*: **Save mine over them** sets the file from disk aside as a copy in *.storyliner/autosave* — the *Saved* message names it — and then saves yours. Once the disk holds your version, the banner goes.
 - **Play your story** at any moment with *Play ▸ Play (F5)*. It opens in a window of its own: see [Play mode and the playable HTML file](play-mode.md).
 - **Shortcuts.** *Help ▸ Keyboard shortcuts* lists the main ones. Every one is on [Files, settings and keyboard shortcuts](files-and-settings.md).
+- **Dialogs and menus answer the keyboard.** A dialog opens with the keyboard in it: *Enter* presses its main button, the one on the right, and *Escape* cancels. *Escape* only ever closes what's on top — a tooltip, a menu, the dialog — and with nothing open, it clears the selection. A question whose answer can't be undone — *Save mine over them*, say — has no main button: *Enter* presses nothing until *Tab* has put the keyboard on a button.
 
 ---
 [Guide home](README.md) · [The project and the project map](project-and-map.md) →

@@ -8,7 +8,7 @@ A **template** is a set of fields you make for one kind of thing in your project
 
 ## Open the Templates page
 
-1. Choose *Project ▸ Templates…*. It opens as a tab.
+1. Choose *Project ▸ Templates*. It opens in a tab of its own, at the right end of the tabs; choose it again and that tab comes forward.
 2. On the left, pick a kind: an **entity** kind — the things in the [Library](glossary.md#l): *Character*, *Location*, *Faction*, or one of your own, like *Item* — or a story element (*Storyline*, *Situation*, *Dialogue*, *Line*).
 3. Its templates show as cards. Click one to open it below.
 
@@ -16,8 +16,11 @@ Each kind has one or more templates and a **default** one (★), which new eleme
 
 ## Make a template
 
-1. With the kind open, click *+ Template* (on the page's toolbar, or beside the cards). It opens below, as *New character template* for a character.
-2. Under *The template*, type its *Name* — *Merchant*. Its *Code name* — the name the game knows this template by — follows the name, *Merchant* too, until you type a code name of your own.
+1. With the kind open, click *+ Template* (on the page's toolbar, or beside the cards). A new card appears — *New character template*, for a character — with its name open on the card and selected, ready to type.
+2. Type its name — *Merchant* — and press *Enter*. (*Escape* keeps *New character template*. To rename it later, double-click its name on the card, or change it under *The template*, below the cards.) Its *Code name* — the name the game knows this template by — follows the name, *Merchant* too, until you type a code name of your own.
+
+   ![The Templates page after + Template: a new card beside Character's templates, its name open and being typed](images/templates-new.png)
+
 3. Click *+ Add a field group ▾* and pick a group the project has, or *New field group…*. Drag a group by ⋮⋮ to change the order.
 4. To make it the kind's default, click *Make default*. Elements on the old default stay on it.
 5. *Delete template…* moves its elements to the default; values that would go are listed first, and one undo brings them back. The default itself can't be deleted: make another the default first.
@@ -48,7 +51,7 @@ The nine types:
 
 ## Fill in an element's fields
 
-![The blacksmith's sheet: his template, Merchant, and its fields under their groups' titles](images/templates-sheet.png)
+![The blacksmith's sheet: their template, Merchant, and its fields under their groups' titles](images/templates-sheet.png)
 
 1. Open the element — a character's sheet, a storyline's details, a line's details.
 2. Pick its template (**1**): beside its name on a sheet, beside *Template* in the details.
