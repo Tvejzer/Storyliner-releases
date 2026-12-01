@@ -1,8 +1,8 @@
 # Files, settings and keyboard shortcuts
 
-This page says what Storyliner keeps on disk and where, which settings belong to the project and which to you, and lists the keyboard shortcuts, by where you use them. Any word it doesn't explain is in the [Glossary](glossary.md).
+This page says what Storyliner keeps on disk and where, which settings belong to the project and which to you, how to change the words the app uses, and lists the keyboard shortcuts, by where you use them. Any word it doesn't explain is in the [Glossary](glossary.md).
 
-![File ▸ Editor settings…: autosaves, undo steps, how much the canvas fades, top to bottom, how conditions are written back, the panel layout](images/files-and-settings-editor.png)
+![File ▸ Editor settings…: autosaves, undo steps, how much the canvas fades, the selection box, blocking arrows into the same node, top to bottom, how conditions are written back, the panel layout](images/files-and-settings-editor.png)
 
 ## The project folder
 
@@ -15,7 +15,7 @@ A project is a folder. Inside it:
 - **.storyliner** — yours alone, never part of the project. Tell your version control to ignore it. It holds:
   - *autosave* — the autosaves, and copies set aside when the file changed on disk (see [Getting started](getting-started.md));
   - *play* — your play mode run, so it's picked up where you left it (see [Play mode and the playable HTML file](play-mode.md));
-  - *view.json* — how you look at the project: which [sections](glossary.md#s) and phase [boxes](glossary.md#b) are folded, which [comment](glossary.md#c) categories are shown, which tracks' phase boxes are shown, the [phase view](glossary.md#p)'s world state and the phase you're writing for, where you dragged the [project map](glossary.md#p)'s boxes and which of its kinds of arrow it hides, and the warnings you [suppressed](glossary.md#s), with their notes;
+  - *view.json* — how you look at the project: which [sections](glossary.md#s) and phase [boxes](glossary.md#b) are folded, which [comment](glossary.md#c) categories are shown, which tracks' phase boxes are shown, the [phase view](glossary.md#p)'s world state and the phase you're writing for, where you dragged the [project map](glossary.md#p)'s boxes and which of its kinds of arrow it hides, and whether you've seen the window your first [Validate](glossary.md#v) opens;
   - *lock.json* — says the project is open, so a second window opens it read-only (see [Lock](glossary.md#l)).
 
 Saving is safe. Storyliner writes to a new file first and then swaps it in, so a crash mid-save never leaves half a file. It also checks that the file on disk hasn't changed since you opened or last saved it.
@@ -34,26 +34,42 @@ There are two windows of settings, both in the *File* menu.
    - *Autosave every — minutes* (10) and *Autosaves kept* (5);
    - *Undo steps kept* (200);
    - *Fade the rest when a node is selected — %* (60). 0 doesn't fade at all;
+   - *Selection box — % of a node inside to count* (100) — how much of a node must be inside a box for it to count: the selection box, a section, a phase's box. 100 is wholly inside;
+   - *Block arrows into the same node* — an arrow from a node can't be dropped back on that node;
    - *Top to bottom* — canvases and the project map run downwards;
-   - *Write conditions back as*: *Words — and, or, not* or *Symbols — &&, ||, !*;
+   - *Write conditions back as*: *Both — each the way it was typed* (where it starts), *Words — and, or, not* or *Symbols — &&, ||, !*;
    - *Layout in use*, *Save layout…* and *Reset to default*, for the panels.
-3. *Back to the defaults* puts the autosaves, undo steps, fading and how conditions are written back as they started; *Top to bottom* and the layout stay as they are. *Close* when you're done.
+3. *Back to the defaults* puts the autosaves, undo steps, fading, the selection box and how conditions are written back as they started; *Top to bottom* and the layout stay as they are. *Close* when you're done.
 
-These are yours too, set in the menus: *View ▸ Minimap*, *View ▸ Highlight paths*, *View ▸ Top to bottom*, *View ▸ Scrolling* (touchpad or mouse), *View ▸ Layout*, and *Edit ▸ Block arrows into the same node*. Play mode's window opens where you last left it, at the size you left it — that's kept for you as well.
+These are yours too, set in the menus: *View ▸ Minimap*, *View ▸ Highlight paths*, *View ▸ Top to bottom*, *View ▸ Scrolling* (*Auto (touchpad or mouse)*, or always one of them) and *View ▸ Layout*. Play mode's window opens where you last left it, at the size you left it — that's kept for you as well.
 
 ### Change the project's settings
 
-![File ▸ Project settings… on Kill the Dragon: its name, default timing, Menu text on options, how much must be inside a box, where the player starts](images/files-and-settings-project.png)
+![File ▸ Project settings… on Kill the Dragon: its name, Templates and Voice-over, default timing, Menu text on options, Hierarchy, Extended links, where the player starts](images/files-and-settings-project.png)
 
 1. Choose *File ▸ Project settings…* (or *Project ▸ Project settings…*).
 2. On its *Project* tab:
    - *Project name*;
-   - *Default line duration — seconds* and *Pause after each line — seconds* — with no duration, lines wait for the player to read on; with no pause, there's none (see [Writing dialogue](dialogue.md));
+   - **Templates** — fields of your own on characters, locations, storylines, lines and the rest (see [Templates and fields](templates.md)). Off in a new project: they're hidden everywhere, and *Project ▸ Templates* is greyed. A project that already has fields or values of its own opens with them on. Turning it off loses nothing;
+   - **Voice-over** — lines' timings, and the voice-over tools as they come. Off in a new project: timings are hidden, and play mode ignores them — lines wait for the player. A timing already in the file stays there;
+   - *Default line duration — seconds* and *Pause after each line — seconds*, while voice-over is on — with no duration, lines wait for the player to read on; with no pause, there's none (see [Writing dialogue](dialogue.md));
    - *Menu text on options* (see [Writing dialogue](dialogue.md));
-   - *How much of a node must be inside a box to count* — for the selection box, sections and phase boxes; 100% unless you change it. *Edit ▸ Selection box: 100% inside…* opens this window too;
-   - *The player starts in* — where play begins (see [Locations and scene lists](locations.md)).
-3. Its *Checks* tab switches kinds of check on and off for the whole project (see [The validator](validator.md)).
+   - **Hierarchy** — where lines, Choices and Hubs may stand: *Strict* (the default), only in dialogues; *Free*, in storylines and situations too; *Warning only*, the same, with the validator listing each (see [Canvases, nodes and wires](canvases.md#lines-outside-a-dialogue-the-hierarchy));
+   - **Extended links** — lets a Link point at a node on another canvas. Off in a new project (see [Canvases, nodes and wires](canvases.md#carry-on-somewhere-else-links));
+   - *The player starts in* — where play begins (see [Locations and situation lists](locations.md)).
+3. Its *Checks* tab switches kinds of check on and off for the whole project, and says which run all the time (see [The validator](validator.md)).
 4. Click *Close*.
+
+## The words the app uses
+
+Every word Storyliner's screen uses for a kind of thing — *situation*, *storyline*, *dialogue*, *line*, *Choice*, *Hub*, *condition*, *fact*, *phase*, *character*, *location*, *template*, *Link*, *section*, *comment*, the toolbar's groups such as *Logic* and *Engine*, the panels and pages such as *Library* and *Project map*, and the rest — comes from one list: the file **names.json**, in the app's own code (`packages/editor/names.json`, beside the tooltips' words). Change a word there and the whole app says the new one: the toolbar, the menus, the tree, tabs and the path, nodes, the details, pages, dialogs, the validator's findings, tooltips, play mode and the playable file. Your projects don't change: their files, IDs and conditions keep their own names, so a project made before opens just the same.
+
+To call situations *scenes*, say:
+
+1. Ask Claude to change the word — "call situations scenes" — and rebuild the app. Or change it yourself: open `names.json`, find the line that starts with `"situation"`, and change only the words on the right — `one` (a scene), `many` (two scenes), `One` and `Many` (at the start of a sentence or on a button: *Scene*, *Scenes*), and `a` — the word before it, *a* or *an*. Never the name on the left: the app finds the word by it.
+2. Rebuild: the next installer — a Windows run's, or a release — says the new word everywhere.
+
+What stays: the words *you* gave things (a template you named *Situation* is yours), the outline format's own words when you import (an outline still says `## Situation:`), and this guide, which follows only when its words are changed with the list.
 
 ## Keyboard shortcuts
 
@@ -106,6 +122,7 @@ These are yours too, set in the menus: *View ▸ Minimap*, *View ▸ Highlight p
 | Click **⤢** | Fit the nodes to the view |
 | Click the zoom figure between **+** and **−** | Back to 100%, where every canvas opens |
 | Drag a toolbar button onto the canvas, or onto an arrow | Add that node there, or put it into the arrow |
+| Drag a toolbar group (*Logic ▾*, *Engine ▾*…) onto the canvas | A small menu there asks which of its nodes to make; *Escape* makes nothing |
 | Drag a situation from the left panel — its row (S) in the *Project* tree, or in *Situations* — onto a storyline's or a situation's canvas | Place it there |
 | Drag a section by its name | Move it, with everything in it |
 | *Alt+click* a comment's link line | Remove that link |

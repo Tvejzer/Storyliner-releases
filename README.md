@@ -17,8 +17,8 @@ mode and the rest. In the app, *Help ▸ Guide* opens it — the guide of the ve
 
 - **[All releases](https://github.com/Tvejzer/Storyliner-releases/releases)** — each version, with what changed in it.
 - **Updates.** Once installed, Storyliner looks for a newer version as it starts; when there is one, its status
-  bar offers *Update to …* — nothing is downloaded until you click it. The Linux AppImage doesn't update itself:
-  download the newer one.
+  bar offers *Update to …* — nothing is downloaded until you click it. The Linux AppImage does the same, and puts
+  the newer AppImage in place of itself.
 - **The guide** (`guide/`) and the import kit's guides (`import/`) are copied here from Storyliner's own
-  repository with each release — this is the guide of 0.4.6, the newest; each release's tag holds the guide
+  repository with each release — this is the guide of 0.4.7, the newest; each release's tag holds the guide
   of its own version.

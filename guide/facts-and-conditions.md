@@ -29,7 +29,7 @@ Phases are facts too — on while a period of the story lasts — and have their
 
 ![Typing a condition in a Condition node: the suggestions show and narrow as you type, Tab takes one, and the node on the canvas shows what was typed](images/facts-and-conditions-typing.gif)
 
-1. Put a **Condition** node on a [canvas](glossary.md#c), from the toolbar, and select it.
+1. Put a **Condition** node on a [canvas](glossary.md#c), from the toolbar's **Logic ▾**, and select it.
 2. Click in **Check** in the details panel — or double-click the node to type on the canvas.
 3. Start typing. Suggestions show facts, phases, quest states and quest facts, each with its type. Keep typing to narrow them; **Tab** or **Enter** takes the one highlighted.
 4. When no suggestion is showing, press **Enter**, or click elsewhere, to keep it. The node leaves by **True** or **False**.
@@ -46,7 +46,7 @@ A condition is written like this:
 | *reputation.Rebels > 10* | a [faction](glossary.md#f)'s reputation |
 | *Lance.location == Hideout*, *player.location in Zabolottya* | where someone is; *in* counts everything inside a place |
 
-Symbols work as well as words: **&&** for *and*, **||** for *or*, **!** for *not*. *File ▸ Editor settings…* ▸ **Write conditions back as** picks how they're shown.
+Symbols work as well as words: **&&** for *and*, **||** for *or*, **!** for *not*. Each condition is shown back the way you typed it: type *&&* and it stays in symbols, type *and* and it stays in words. *File ▸ Editor settings…* ▸ **Write conditions back as** can show every one the same way instead — **Words** or **Symbols**; **Both** (each as typed) is where it starts.
 
 ## Set facts as the story passes
 

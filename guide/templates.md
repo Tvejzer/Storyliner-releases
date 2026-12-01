@@ -1,10 +1,19 @@
 # Templates and fields
 
-A **template** is a set of fields you make for one kind of thing in your project — characters, places, storylines, lines — so it carries the data the game needs: a merchant's prices, a quest's reward, a line's emotion. Fields come in **field groups** — named lists of fields, made once and put into any number of templates — and every **element** on a template — each character, place, storyline or line that uses it — has the same fields, filled in on its sheet or in its details.
+A **template** is a set of fields you make for one kind of thing in your project — characters, locations, storylines, lines — so it carries the data the game needs: a merchant's prices, a quest's reward, a line's emotion. Fields come in **field groups** — named lists of fields, made once and put into any number of templates — and every **element** on a template — each character, location, storyline or line that uses it — has the same fields, filled in on its sheet or in its details.
 
 ![The Templates page of Kill the Dragon: Character's templates, Merchant open](images/templates-page.png)
 
 *In the picture: **1** the list — kinds of entity, story elements, field groups, starters; **2** the kind's templates as cards, ★ the default; **3** the open template's field groups, in the order a sheet shows them; **4** a preview of what a character on it shows.*
+
+## Turn templates on
+
+Templates are off in a new project, so nothing about them is in your way until you want them. Off, they're hidden everywhere — no template or fields on a sheet or in the details, no kinds of your own in the Library — and *Project ▸ Templates* is greyed; hovering it says *Turn templates on in Project settings*.
+
+1. Choose *File ▸ Project settings…*.
+2. Tick **Templates**. One undo step.
+
+A project that already has fields, field groups, kinds or values of its own opens with them on. Turning them off later loses nothing: it all comes back when you turn them on again.
 
 ## Open the Templates page
 
@@ -85,6 +94,6 @@ A **starter** is a ready-made group of nodes and arrows — a merchant's convers
 - *+ Kind…*, on the Templates page, makes a kind of your own — items, creatures. Name it and click *Create*: it gets a heading in the Library and a default template.
 
 ---
-← [Locations and scene lists](locations.md) · [Guide home](README.md) · [The journal, the codex and interface text](journal.md) →
+← [Locations and situation lists](locations.md) · [Guide home](README.md) · [The journal, the codex and interface text](journal.md) →
 
 Spec: §4.21

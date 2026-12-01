@@ -10,11 +10,11 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 ## A
 
-**Add dialogue to** — a node that puts an option on a character's wheel when the flow reaches it, and waits there until the player picks it; then the conversation it leads to plays. It's how a quest giver offers a quest. → [Quests, events and triggers](quests-and-events.md)
+**Add dialogue to** — a node that puts an option on a character's wheel when the flow reaches it, and waits there until the player picks it — or, with its *goes on* wired, carries straight on; when picked, the conversation it leads to plays. It's how a quest giver offers a quest. → [Quests, events and triggers](quests-and-events.md)
 
-**Add scene to** — a node that puts a scene on a place's scene list from a quest, and waits there until the scene starts. → [Locations and scene lists](locations.md)
+**Add situation to** — a node that puts a situation on a location's situation list from a quest, and waits there until the situation starts — or, with its *goes on* wired, carries straight on. → [Locations and situation lists](locations.md)
 
-**Already there** — a scene that starts quietly once it's on a place's list and its condition holds, and goes on until it ends, putting its options on people's wheels. → [Locations and scene lists](locations.md)
+**Already there** — a situation that starts quietly once it's on a location's list and its condition holds, and goes on until it ends, putting its options on people's wheels. → [Locations and situation lists](locations.md)
 
 **Arrow** — the line that joins two nodes on a canvas, in the order they play; also called a wire. → [Canvases, nodes and wires](canvases.md)
 
@@ -36,7 +36,7 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Box** — a phase drawn on the canvas it belongs to, around the nodes the flow reaches while it's on. → [Phases](phases.md)
 
-**Breadcrumb** — the path above a canvas — storyline › situation › dialogue — that says where you are and how you got there; inside a place's scene, the place's name comes right after the project's, at any depth — click it for the place's sheet. → [Canvases, nodes and wires](canvases.md)
+**Breadcrumb** — the path above a canvas — storyline › situation › dialogue — that says where you are and how you got there; inside a location's situation, the location's name comes right after the project's, at any depth — click it for the location's sheet. → [Canvases, nodes and wires](canvases.md)
 
 **Break hub** — a node that leaves the hub around it, wired from an option such as *Goodbye*. → [Writing dialogue](dialogue.md)
 
@@ -50,6 +50,8 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Character view** — a character's sheet opened at *Everything they say*. → [Reading tools](reading-tools.md)
 
+**Check all the time** — a kind of check, or every kind, kept up to date as you edit instead of waiting for *Validate*; set in *Project settings ▸ Checks*. → [The validator](validator.md)
+
 **Choice** — a node that offers the player options, each leading its own way. → [Writing dialogue](dialogue.md)
 
 **Code name** — the name conditions, assignments and the game use for a fact, a quest or anything else: no spaces, like *escaped_from_jail*. → [Facts, conditions and world states](facts-and-conditions.md)
@@ -58,7 +60,7 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Comment** — a note on a canvas or an element: a design note, a TODO, a direction for the voice actor — each kind a comment category. → [Canvases, nodes and wires](canvases.md)
 
-**Condition** — a check on facts, such as *player_is_wanted and not escaped_from_jail*; a Condition node sends the flow one way or another by it. → [Facts, conditions and world states](facts-and-conditions.md)
+**Condition** — a check on facts, such as *player_is_wanted and not escaped_from_jail* — or, in symbols, *player_is_wanted && !escaped_from_jail*: each is shown back the way it was typed, unless *Editor settings* says Words or Symbols for all; a Condition node sends the flow one way or another by it. → [Facts, conditions and world states](facts-and-conditions.md)
 
 **Coverage grid** — characters and locations, or storylines, down the side, phases across the top: how much of each reacts in each phase. → [Phases](phases.md)
 
@@ -70,11 +72,13 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Dialogue** — a conversation: lines, choices and hubs on a canvas of its own, inside a situation or on a character. → [Writing dialogue](dialogue.md)
 
-**Directed** — a situation's mode where the player takes part and the story leads; *Cutscene* and *Free play* are the others. A label for you: it doesn't change how the situation plays. → [The project and the project map](project-and-map.md)
+**Directed** — a situation's mode where the player takes part and the story leads; *Cutscene* and *Free play* are the others. A label for you, in a yellow dashed [WIP](glossary.md#w) box: it doesn't change how the situation plays. → [The project and the project map](project-and-map.md)
 
 ## E
 
-**Editor settings** — your own settings, for you on this computer: autosaves, undo, the panels, touchpad or mouse, where the play window was. → [Files, settings and keyboard shortcuts](files-and-settings.md)
+**Editor settings** — your own settings, for you on this computer: autosaves, undo, the panels, touchpad or mouse, how conditions are written back, how much of a node a selection box must hold, whether an arrow can go back into its own node, where the play window was. → [Files, settings and keyboard shortcuts](files-and-settings.md)
+
+**Example project** — a small project that shows every feature, which comes with Storyliner: *Help ▸ Open the example project*. → [Getting started](getting-started.md)
 
 **Engine event** — something the story tells the game to do — play a sound, open a shop — logged by play mode, not run. → [Quests, events and triggers](quests-and-events.md)
 
@@ -82,9 +86,11 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Entry pin, exit pin** — the ways into and out of a canvas: a situation is entered through an entry pin and left through an exit pin. → [Canvases, nodes and wires](canvases.md)
 
-**Error** — a validator finding that means the story can't run as written; it can't be suppressed. → [The validator](validator.md)
+**Error** — a validator finding that means the story can't run as written; its kind can't be switched off. → [The validator](validator.md)
 
 **Execution** — a node that sets facts as the flow passes. → [Facts, conditions and world states](facts-and-conditions.md)
+
+**Extended links** — a Project settings switch, off unless turned on, that lets a Link point at a node on another canvas: in another situation, or inside a dialogue. → [Canvases, nodes and wires](canvases.md#carry-on-somewhere-else-links)
 
 ## F
 
@@ -116,9 +122,15 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Ghost** — a faded box beside a frame's pin that shows what's on the other side of that door, on the canvas around: what leads in, or where the way out goes. Double-click it to go there. → [Canvases, nodes and wires](canvases.md)
 
+**Goes on** — the second way out of an Add dialogue to or Add situation to node: wired, the flow carries straight on from it while what the node added waits for the player. The way out to what's added is marked ➜. → [Quests, events and triggers](quests-and-events.md#let-the-story-go-on-goes-on)
+
 ## H
 
 **Hub** — a menu the player comes back to after each option, until they leave: *ask about anything*. → [Writing dialogue](dialogue.md)
+
+**Hide from canvas** — the Problems bar's button that takes the validator's badges off the canvas, the list kept, until *Show on canvas* or the next Validate. → [The validator](validator.md)
+
+**Hierarchy** — a Project settings choice of where lines, Choices and Hubs may stand: *Strict*, only in dialogues; *Free*, in storylines and situations too; *Warning only*, the same, the validator listing each. → [Canvases, nodes and wires](canvases.md#lines-outside-a-dialogue-the-hierarchy)
 
 ## I
 
@@ -126,7 +138,7 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Import kit** — the guides that let an AI agent turn another tool's quest into an outline, and the tool it runs to make a project of it. → [Importing](importing.md)
 
-**Interaction point** — the code name of a thing in the level — a notice board, a door — that the player uses to start a *when used* scene. → [Locations and scene lists](locations.md)
+**Interaction point** — the code name of a thing in the level — a notice board, a door — that the player uses to start a *when used* situation. → [Locations and situation lists](locations.md)
 
 **Interface text** — the game's own words — menus, the HUD, tutorials — in text tables, ready to be translated with the rest when translations come. → [The journal, the codex and interface text](journal.md)
 
@@ -150,7 +162,11 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Line ID** — the permanent code each piece of player-facing text gets, so its translations and recordings can follow it once those come. → [Templates and fields](templates.md)
 
-**Location** — a place in the game world, one inside another: a city, a tavern, a back room. → [Locations and scene lists](locations.md)
+**Link** — a small node that points at another node: arrows into it carry on there, as if drawn to it. *← N links* on a node says how many point at it. → [Canvases, nodes and wires](canvases.md#carry-on-somewhere-else-links)
+
+**List of names** — the file *names.json* in the app's code that holds the word the screen uses for every kind of thing; change *situation* to *scene* there, rebuild, and the whole app says scene. → [Files, settings and keyboard shortcuts](files-and-settings.md#the-words-the-app-uses)
+
+**Location** — a place in the game world, one inside another: a city, a tavern, a back room. → [Locations and situation lists](locations.md)
 
 **Lock** — what stops the same project being edited in two windows at once: the second opens read-only. → [Getting started](getting-started.md)
 
@@ -186,7 +202,7 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **One-liner** — a single line a character says without a conversation: passing by, or when they won't talk. → [Characters](characters.md)
 
-**Only during, not during** — the chips on a sheet that say in which phases something is offered: a character's options, entry lines, one-liners and pools, and a place's scenes. → [Phases](phases.md)
+**Only during, not during** — the chips on a sheet that say in which phases something is offered: a character's options, entry lines, one-liners and pools, and a location's situations. → [Phases](phases.md)
 
 **Outline** — a plain text file, *Name.outline.md*, that describes a quest by names; Storyliner makes a project of it. → [Importing](importing.md)
 
@@ -220,7 +236,7 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Project map** — every storyline at once, with the arrows between them: what unlocks what. → [The project and the project map](project-and-map.md)
 
-**Project settings** — settings kept in the project, for everyone: its name, default timing, menu text on options, how much of a node must be inside a box, where the player starts, the checks switched off. → [Files, settings and keyboard shortcuts](files-and-settings.md)
+**Project settings** — settings kept in the project, for everyone: its name, templates and voice-over on or off, default timing, menu text on options, the hierarchy, extended links, where the player starts, the checks switched off and those run all the time. → [Files, settings and keyboard shortcuts](files-and-settings.md)
 
 ## Q
 
@@ -236,9 +252,11 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Reading view** — a page that shows the story to read, not to type on: the script view, the storyline view and the fact view. In the script and storyline views, click a line to change it in the details panel; anything else — and every row of a fact view — takes you there. → [Reading tools](reading-tools.md)
 
+**Recover unsaved work?** — what Storyliner asks when it opens a project whose unsaved work an autosave holds: two cards, *Your unsaved work* and *The saved file*, with what the autosave changed in a few words. → [Getting started](getting-started.md)
+
 **Remove dialogue from** — a node that takes things off a character's sheet for the rest of the playthrough: options on their wheel, entry lines, one-liners, whole pools. → [Quests, events and triggers](quests-and-events.md)
 
-**Remove scene from** — a node that takes scenes off a place's scene list from a quest. → [Locations and scene lists](locations.md)
+**Remove situation from** — a node that takes situations off a location's situation list from a quest. → [Locations and situation lists](locations.md)
 
 **Report** — what an import did: what came in and what came out, what needs your hand, what the checks found. → [Importing](importing.md)
 
@@ -250,9 +268,7 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 ## S
 
-**Scene** — a situation put on a place's scene list — a small flow of the place's own, or one a quest adds: it plays on arrival, when used, or is already there. Not a situation's mode: that's *Directed*. → [Locations and scene lists](locations.md)
-
-**Scene list** — what can happen at a place, in the order the game reads it. → [Locations and scene lists](locations.md)
+**Situation list** — what can happen at a location, in the order the game reads it. → [Locations and situation lists](locations.md)
 
 **Script view** — a reading view of a dialogue, top to bottom, like a screenplay. → [Reading tools](reading-tools.md)
 
@@ -264,7 +280,7 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Situation** — a part of the story — at the customs, in the tavern — that a storyline places; it holds dialogues and other nodes. Its mode — *Cutscene*, *Directed* or *Free play* — is a label for you. → [The project and the project map](project-and-map.md)
 
-**Speaker** — who says a line: a character, *Player*, *Narrator*, or *UI* for words shown on screen; a place's lines can also be said by *Anyone*. → [Writing dialogue](dialogue.md)
+**Speaker** — who says a line: a character, *Player*, *Narrator*, or *UI* for words shown on screen; a location's lines can also be said by *Anyone*. → [Writing dialogue](dialogue.md)
 
 **Starter** — a ready-made piece of story — nodes and arrows, such as a merchant's conversation — that you insert as a fresh copy, on the same kind of canvas it was made on. → [Templates and fields](templates.md)
 
@@ -274,17 +290,17 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 **Strip** — a phase from above — the game's, or an outer storyline's or situation's — drawn along the top of a canvas's frame. → [Phases](phases.md)
 
-**Suppress** — hide one warning from your own list, with a note saying why it's fine; a teammate still sees it. → [The validator](validator.md)
-
 ## T
 
 **Taken** — a quest's state once the player has started it. → [Quests, events and triggers](quests-and-events.md)
 
-**Template** — what a kind of thing is made of: its field groups and fields, such as *Merchant* for characters who trade. → [Templates and fields](templates.md)
+**Template** — what a kind of thing is made of: its field groups and fields, such as *Merchant* for characters who trade. Off in a new project until turned on in *Project settings*. → [Templates and fields](templates.md)
 
 **Text table** — a table of interface text — *Main menu*, *HUD* — each row a key and its words. → [The journal, the codex and interface text](journal.md)
 
-**Timing** — how long a line stays before the next one, in seconds, and any pause after it. → [Writing dialogue](dialogue.md)
+**Timing** — how long a line stays before the next one, in seconds, and any pause after it; shown, and used in play, only while voice-over is on in *Project settings*. → [Writing dialogue](dialogue.md)
+
+**Toolbar group** — a toolbar button with ▾, such as *Logic ▾*, holding a few kinds of node: click it to pick one, or drag it onto the canvas and pick one where you let go. → [Canvases, nodes and wires](canvases.md)
 
 **Top to bottom** — a way of showing canvases and the project map with the flow running downwards instead of to the right. → [Canvases, nodes and wires](canvases.md)
 
@@ -300,21 +316,27 @@ Every Storyliner word this guide uses, in a sentence each, with the page that ex
 
 ## V
 
-**Validator** — the checks Storyliner runs on your project as you edit, finding what can't run and what looks like a hole. → [The validator](validator.md)
+**Validate** — run the validator on the whole project: the Problems bar's button, or *Tools ▸ Validate*. Its findings stay listed, with the time, until the next Validate. → [The validator](validator.md)
+
+**Validator** — the checks Storyliner runs on your project when you validate — and, for the kinds checked all the time, as you edit — finding what can't run and what looks like a hole. → [The validator](validator.md)
 
 **Variant** — another version of a line that plays instead when its label — a condition or a phase — is true. → [Writing dialogue](dialogue.md)
 
 **Version control** — the tool a team shares files through and keeps their history in, such as git. → [Files, settings and keyboard shortcuts](files-and-settings.md)
 
+**Voice-over** — recorded lines. On in *Project settings*, a line's timing shows and play mode waits it out; off, as in a new project, timings are hidden and lines wait for the player. → [Writing dialogue](dialogue.md)
+
 ## W
 
 **Wait for trigger** — a node where the flow waits until the game fires a trigger. → [Quests, events and triggers](quests-and-events.md)
 
-**Warning** — a validator finding that looks like a hole but doesn't stop the story; it can be suppressed with a note. → [The validator](validator.md)
+**Warning** — a validator finding that looks like a hole but doesn't stop the story; its kind can be switched off. → [The validator](validator.md)
 
 **Wheel** — the menu of things to talk about with a character, offered after their entry line. → [Characters](characters.md)
 
-**When used** — a scene that waits until the player uses its interaction point. → [Locations and scene lists](locations.md)
+**When used** — a situation that waits until the player uses its interaction point. → [Locations and situation lists](locations.md)
+
+**WIP** — the yellow dashed box round something that is a work in progress: it can be set or seen, but does nothing yet — a situation's mode, play mode's *Languages and voices*, the translation and voice-over checks, and the comment categories *VO direction* and *Translator note*. Its tooltip says what it will do once built. It shows in the details, settings, menus and lists, never on a canvas. → [The project and the project map](project-and-map.md)
 
 **Wire** — see Arrow. → [Canvases, nodes and wires](canvases.md)
 

@@ -35,9 +35,9 @@ Each of these opens the play window, or brings it to the front, and starts there
 
 The **game panel**, on the left (1), does what the game would do:
 
-1. **Where the player is:** pick a place under *Go to…* to move there. Its arrival scenes play.
+1. **Where the player is:** pick a place under *Go to…* to move there. Its arrival situations play.
 2. **Here:** the characters here. Click **Talk** beside one, or pick a [one-liner](glossary.md#o) under *One-liner…*. For a generic character, pick which of their NPCs first, in the list beside their name. *Talk to anyone…* reaches any character, wherever they are.
-3. **Scenes here:** the place's [scene list](glossary.md#s) as the game reads it. A *when used* scene is a button: click it to use it.
+3. **Situations here:** the location's [situation list](glossary.md#s) as the game reads it. A *when used* situation is a button: click it to use it.
 4. **Waiting:** every [*Wait for trigger*](glossary.md#w) node that's waiting. Set the facts the game would write first, then click its **Fire …** button, which names the [trigger](glossary.md#t), to fire it.
 5. **Quests:** the quests available or taken, and what each is waiting for. Click one to see only its lines in the story; click it again for everything.
 6. **Engine events:** the [engine events](glossary.md#e) sent, logged but not run.

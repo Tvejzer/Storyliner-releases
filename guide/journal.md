@@ -34,7 +34,7 @@ Click a step to see it in the details; double-click an entry to edit its words t
 
 The **Journal node** puts the journal into the flow, where things happen.
 
-1. On the canvas toolbar, click *Journal* (**1**), or choose *Insert ▸ Journal*. A new one starts as *Add an entry*.
+1. On the canvas toolbar, click *Journal ▾* (**1**) and pick *Journal*, or choose *Insert ▸ Journal*. A new one starts as *Add an entry*.
 2. Select the node (**2**). In its details (**3**), pick the *Journal quest*.
 3. Under *Does*, pick the one thing it does: *Show the quest*, *Add an entry*, *Move an objective* (show, complete or fail one), *Finish the quest*, *Fail the quest*, or *Unlock a codex page*.
 4. For an entry, type its words — a note the player reads, *"The wizard is dead…"*. For an objective, pick it and what it moves to: *shown*, *done* or *failed*; *New objective…* makes one from here. For a codex page, pick the *Entity* the page is written on — a character, a place, anything in the Library — and the *Page*; no journal quest is needed.

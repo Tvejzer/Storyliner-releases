@@ -9,10 +9,10 @@ A phase is a period of your story — *the war*, *winter*, *Day 2*. Nodes on the
 ## Make a phase and start it
 
 1. Open the canvas where the phase begins — a storyline, a situation or a dialogue.
-2. On the toolbar, click *Phase ▾* and pick *Phase start* (or use *Insert ▸ Phase start*).
+2. On the toolbar, click *Logic ▾* and pick *Phase start* (or use *Insert ▸ Phase start*).
 3. With the new node selected, type the new phase's code name in the details, in the box *new phase: its code name* — *the_war* — and press Enter, or click *Create phase*. The phase belongs to the canvas you're on, unless you pick another level beside the name. To start a phase that already exists, pick it from the list above instead.
 4. Wire the node into the flow — the arrows the story moves along — where the phase begins. Its box appears around everything the flow reaches after it.
-5. Where the phase ends, add *Phase ▾ ▸ Phase end* and pick the phase. Starting another phase of the same track ends it too.
+5. Where the phase ends, add *Logic ▾ ▸ Phase end* and pick the phase. Starting another phase of the same track ends it too.
 
 A phase can have as many starts and ends as you need, in different places: the war breaks out whichever way the player goes.
 
@@ -30,6 +30,7 @@ A phase can have as many starts and ends as you need, in different places: the w
 1. On a canvas, **its own phases are boxes**. A node inside a box has a band across its top in the phase's colour.
 2. **Phases from above** — the game's, or an outer storyline's — are **strips along the top of the [frame](glossary.md#f)** (**1** in the picture). A line runs up from the node that starts one (**2**): solid where it starts, dashed where it ends.
 3. On the project map, game phases are **bands** across the storylines (see [The project and the project map](project-and-map.md)).
+4. **A phase with nothing in it isn't drawn**: no box on a canvas where it would hold only its own Phase start and Phase end nodes, and no band on the project map for a phase no storyline starts, ends or sits in. Put something in it, and it's drawn again. A strip along a frame's top is drawn as before: it says what's on, not what's here.
 
 Moving a box: drag its bar, and its nodes move with it. Right-click the bar to *Fold* the box into its bar, open its [*Fact view*](glossary.md#f), see what uses it (*Used by*), *Write for this phase*, or *Hide this track*. *View ▸ Phase tracks* shows or hides whole tracks.
 
@@ -62,7 +63,7 @@ Putting a node in or out of a box changes only the layout, never the flow:
 
 ![The Head Nurse's one-liners: one only during Day 1, the other only during Day 2](images/phases-chips.png)
 
-On a [sheet](glossary.md#s), many things can be **only during** some phases and **not during** others: a character's own dialogues, the options *Add dialogue to* nodes put on their wheel, their [entry lines](glossary.md#e), [one-liners](glossary.md#o) and [pools](glossary.md#p), and a location's scenes.
+On a [sheet](glossary.md#s), many things can be **only during** some phases and **not during** others: a character's own dialogues, the options *Add dialogue to* nodes put on their wheel, their [entry lines](glossary.md#e), [one-liners](glossary.md#o) and [pools](glossary.md#p), and a location's situations.
 
 1. Open the character's or location's sheet.
 2. Find the item, and click *+ phase* beside its condition.
@@ -129,6 +130,6 @@ In The Fallen Leaves everyone speaks inside situations, so the grid is all red b
 - A game phase starting or ending will also tell the game, so it can change the music or the weather. That comes with the Unreal plugin, in a later stage.
 
 ---
-← [Quests, events and triggers](quests-and-events.md) · [Guide home](README.md) · [Locations and scene lists](locations.md) →
+← [Quests, events and triggers](quests-and-events.md) · [Guide home](README.md) · [Locations and situation lists](locations.md) →
 
 Spec: §4.24, §7.9, §7.11

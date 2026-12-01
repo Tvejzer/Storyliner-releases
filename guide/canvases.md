@@ -6,7 +6,7 @@ A canvas is where you build the story: inside a storyline, a situation or a dial
 
 ## What's on a canvas
 
-1. **The toolbar** along the top adds the nodes this canvas may hold. A storyline holds situations and the logic between them: Condition and Execution nodes and the like. A situation holds dialogues too. A dialogue holds lines, choices and hubs, logic of its own and dialogues inside it, but no situations.
+1. **The toolbar** along the top adds the nodes this canvas may hold. A storyline holds situations and the logic between them: Condition and Execution nodes and the like. A situation holds dialogues too. A dialogue holds lines, choices and hubs, logic of its own and dialogues inside it, but no situations. A **Link** goes on any canvas (below). Lines, Choices and Hubs go only in dialogues — unless the project's **Hierarchy** is Free (see *Lines outside a dialogue*, below). See *The toolbar's buttons and groups*, below.
 2. **Nodes.** Each is a box: a line someone says, a Choice, a Condition, a placed situation, and so on. Its ways in are dots — *pins* — on its left side, its ways out on its right.
 3. **Choices and Hubs** have one way out per option, each with its name.
 4. **Arrows** go from a way out to a way in. The story follows them.
@@ -35,7 +35,27 @@ A canvas opens at 100%, the size you read and write at. If its nodes fit on scre
 1. Click a toolbar button. With one node selected, the new node comes **wired after it**: beside it on its right (below it, when the canvas is turned top to bottom), level with the way out it follows. If that way out already leads somewhere, the new node goes into that arrow — *A → B* becomes *A → new → B* — and what comes after it on that row moves right to make room. With nothing selected, or several things, it lands at the free spot nearest the middle of the view.
 2. Or drag the button onto the canvas: the node lands where you let go. It isn't wired to anything, even with a node selected. A node with one way in and one way out — a line, an Execution and the like — let go on an arrow is put into it, and the row after it moves along to make room.
 3. Or use the *Insert* menu, which works as a toolbar click. Or right-click empty canvas ▸ *Add here* and pick the kind: the node lands where you right-clicked. With one node selected it comes wired after it — into its arrow, if its way out already leads somewhere — but nothing moves to make room: it keeps the spot you chose.
-4. Buttons with **▾**, such as *Engine ▾* or *Phase ▾*, offer a few kinds: click one in the list, or drag it from there. Inside a dialogue, *Character ▾* and *Place ▾* have only one kind each, so there they're plain buttons named as their node: **Remove dialogue from** and **Remove scene from**.
+4. Groups with **▾**, such as *Logic ▾* or *Engine ▾*, hold a few kinds: click the group and pick one in its list, or drag one from the list. **Drag the group itself** onto the canvas and a small menu opens where you let go, asking which of its nodes to make: pick one and it's made right there — onto an arrow, put into it. *Escape* makes nothing.
+
+![Logic ▾ dragged onto a situation's canvas: a small menu where it was let go asks which of its nodes to make](images/canvases-group-drop.png)
+
+### The toolbar's buttons and groups
+
+![A storyline's toolbar with Dialogue ▾ open: Add dialogue to and Remove dialogue from, then Dialogue, Line, Choice, Hub and Break hub greyed (1)](images/canvases-toolbar.png)
+
+On a storyline's or a situation's canvas, from the left:
+
+- **Situation** — a new situation, placed here.
+- **Dialogue ▾** — *Add dialogue to*, *Remove dialogue from*, *Dialogue*, *Line*, *Choice*, *Hub*, *Break hub*.
+- **Logic ▾** — *Condition*, *Execution*, *Phase start*, *Phase end*, *Phase switch*.
+- **Journal ▾** — *Quest* and *Journal*.
+- **Location ▾** — *Add situation to*, *Remove situation from*.
+- **Engine ▾** — *Engine event*, *Wait for trigger*.
+- **Link**, **Section**, **Comment**.
+
+On a dialogue's canvas it's the same, but *Line* and *Choice* are buttons of their own, right after *Dialogue ▾* — which there holds *Add dialogue to*, *Remove dialogue from* and *Dialogue* — then *Hub ▾*, with *Hub* and *Break hub*, all before *Logic ▾* and *Journal ▾*.
+
+What this canvas can't hold stays in its place, greyed (1): point at it and its tooltip says where it can go. A storyline never holds a dialogue, so there *Dialogue* is greyed — it goes inside a situation or a dialogue. Under a Strict hierarchy, *Line*, *Choice*, *Hub* and *Break hub* are greyed on a storyline's or a situation's canvas — they go inside a dialogue. In a dialogue, *Situation* is greyed: situations go on a storyline's or a situation's canvas.
 
 A node is wired from the first of the selected node's ways out that has no arrow yet — a Condition's *False* when its *True* already leads on. When the selected node has only one way out the new node can follow, and it already leads somewhere, the new node goes into that arrow: after a line, and after a placed situation or a dialogue with one exit too — even when that exit leads to the frame's own exit, such as a new storyline's *done*. When it has several ways out and every one already leads somewhere — a Condition with *True* and *False* both wired, a Choice with every option wired — the new node lands beside it, not wired. A Choice's or a Hub's options take only a line or a Condition. A *Section* or a *Comment* is never wired to anything.
 
@@ -72,6 +92,34 @@ A node made after one that's inside a section joins that section: if it lands ou
 - **Put a node into an arrow:** right-click the arrow ▸ *Insert node here*, and pick the kind in the list beside it. The new node goes in where you right-clicked, selected, and what comes after it on that row moves right to make room; a line's text is ready to type. Or drag a toolbar button onto the arrow. An arrow that runs back, or into the frame's exit, makes no room: the new node goes to the nearest free spot, level with the node before it.
 - **Loops are fine** — back to the tavern, try again. But an arrow can't go from a node straight back into itself while *Edit ▸ Block arrows into the same node* is ticked — and it's ticked to begin with.
 
+## Carry on somewhere else: Links
+
+A **Link** is a small node that points at another node. Arrows into the Link carry on at that node, as if they were drawn to it — in play, in the playable file, and in every list and check. Use one instead of a long arrow across the canvas, or to go through a part of the story again without copying it: a dialogue is used again by linking to it.
+
+![A Link in the Ealdorman's talk: the option Say that again leads to it (1), and it carries on at the Narrator's line about Lance, which shows ← 1 link (2); in the details, Carries on at (3)](images/canvases-link.png)
+
+1. Click **Link** on the toolbar (or *Insert ▸ Link*). With one node selected it comes wired after it, as any new node does (1).
+2. In the details, pick where it **Carries on at** (3): any node on the same canvas except a section, a comment or another Link. Until then the Link says *unfinished* and the problems list counts it.
+3. The Link now shows the node's words and kind — *→ The Ealdorman says that Lance is a blacksmith's apprentice… · line*. The node it points at shows **← 1 link** above it (2).
+
+- **Double-click a Link** to go to its node; *Ctrl+double-click* opens it in a new tab. Click **← N links** on a node to go to the Link — with several, pick one from the list.
+- **Delete the node a Link points at** and the Link stays, saying *points at nothing*: the validator lists it as a broken reference until you point it somewhere else, or delete it.
+- **Extended links.** With *File ▸ Project settings…* ▸ **Extended links** ticked (it's off in a new project), a Link can point at a node on another canvas: in another situation, or inside a dialogue. In its details, type a few words under **Or find a node anywhere** and click the node. A Link that enters another situation is drawn as *Extended link*, with that situation's exits as its ways out — wire them as you'd wire a placed situation's. When the node has several ways in, pick the one under **Enters by**. A storyline's nodes can't be reached from outside it, nor a situation that places the Link's own.
+- **Turn Extended links off** and the ones you made stay and still play; the validator warns of each, with **Turn on Extended links** as its fix.
+
+## Lines outside a dialogue: the hierarchy
+
+*File ▸ Project settings…* ▸ **Hierarchy** says where lines, Choices, Hubs and Break hubs may stand:
+
+- **Strict** — the default — only in dialogues. On a storyline's or a situation's canvas they're greyed in the toolbar's *Dialogue ▾* list (1), and their tooltip says they go in a dialogue.
+
+  ![A situation's toolbar under a Strict hierarchy, Dialogue ▾ open: Line, Choice, Hub and Break hub greyed (1)](images/canvases-hierarchy.png)
+
+- **Free** — in storylines and situations too. Lines, Choices and Hubs that stand outside a dialogue play as if they were in one of their own, from the first of them until the flow leaves them, with the same rules for who speaks.
+- **Warning only** — as Free, and the validator lists each one as *stands outside a dialogue*, with **Wrap in a dialogue** as its fix: it puts that node, and the lines, Choices and Hubs wired to it, into a new dialogue in their place.
+
+Set it back to Strict and nothing is lost: the lines outside a dialogue stay and still play, and the validator says so.
+
 ## Select
 
 1. Click a node to select just that node, even when an arrow was selected before. Its details show on the right.
@@ -102,7 +150,7 @@ A name can't be left empty. Empty one on the canvas and press *Enter*, and Story
 ![The section Choosing a side around two placed situations](images/canvases-section.png)
 
 - **A section** is a box that groups nodes under a heading. Select the nodes and press *Ctrl+G* (*Edit ▸ Group in section*), or click *Section* on the toolbar. Drag a section by its name to move it with everything in it; double-click the name to rename it. Click **▾** beside the name to fold it into a bar, and **▸** to unfold it — that's only for you. *Ctrl+Shift+G* (*Edit ▸ Ungroup*) takes it away and leaves what was in it.
-- **A comment** is a note on the canvas. Click *Comment* on the toolbar and choose its kind — its category. *Comments: all shown ▾* on the toolbar, or *View ▸ Comment categories*, shows and hides each category, only for you. To tie a comment to nodes, select it and them, right-click the comment ▸ *Link to the other selected nodes and arrows*.
+- **A comment** is a note on the canvas. Click *Comment* on the toolbar and choose its kind — its category. *VO direction* and *Translator note* sit in a yellow dashed [WIP](glossary.md#w) box wherever they're listed — in a drop-down, *(WIP)* follows the name; on the canvas itself, never: such notes are kept and shown like any other, but nothing uses them yet; with voice-over and translation, they'll go to the actors and the translators. *Comments ▾* on the toolbar, or *View ▸ Comment categories*, shows and hides each category, only for you; while some are hidden, the button says how many of them show — *Comments 4 of 5 ▾*. To tie a comment to nodes, select it and them, right-click the comment ▸ *Link to the other selected nodes and arrows*.
 - **Colour:** right-click a node ▸ *Colour*.
 
 ## Copy, paste, duplicate and delete

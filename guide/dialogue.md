@@ -9,7 +9,7 @@ A dialogue is a conversation, written as lines wired one to the next on its own 
 ## Make a dialogue
 
 1. Open a situation's canvas: click the situation in the Project tab, or double-click its box on the storyline's canvas.
-2. Click **Dialogue** on the toolbar above the canvas, or drag it onto the canvas. Its name is open, ready to type: type it and press **Enter**.
+2. Click **Dialogue ▾** on the toolbar above the canvas and pick **Dialogue**, or drag it from the list onto the canvas. Its name is open, ready to type: type it and press **Enter**.
 3. Double-click the new dialogue to open its own canvas. That's where its lines go.
 
 A dialogue has one way in and as many ways out as you need. A linear talk is a short chain of lines; a talk with choices fans out and either joins up again or leaves by different exits.
@@ -63,11 +63,11 @@ An option with no condition always shows.
 
 A hub is the "ask me about anything" node (1). Options branch off it; when a branch ends without an arrow, the talk comes back to the hub, which remembers which options were used.
 
-1. Click **Hub** on the toolbar and name its options, as for a Choice: on the canvas, its first option's name is open; in the details panel (3), **Tab** goes from a name to its once-used list and on to the next name.
+1. Click **Hub ▾ ▸ Hub** on the toolbar and name its options, as for a Choice: on the canvas, its first option's name is open; in the details panel (3), **Tab** goes from a name to its once-used list and on to the next name.
 2. For each option, pick what happens once it has been used: it **disappears**, **greys out** (still there to pick, marked as heard), or **stays** as it was. A new option greys out.
 3. Under **What it remembers** (4), choose **Forgets when the conversation ends** or **Keeps it for good** — "you asked me that already".
 4. Under **When every option has been used**, choose **Leave by the exit on its own**, or **Carry on until a Break Hub**.
-5. To let the player leave whenever they like, add an option such as *Goodbye* and wire it to a Break hub node — **Break hub** on the toolbar. A Break hub leaves the hub and carries on from its own way out.
+5. To let the player leave whenever they like, add an option such as *Goodbye* and wire it to a Break hub node — **Hub ▾ ▸ Break hub** on the toolbar. A Break hub leaves the hub and carries on from its own way out.
 
 Lines in a branch show their part on the canvas: the *start line (hub)* an option leads to (2), lines in the branch, and the *end line (hub)* after which the talk goes back. An end line's **Back to the hub** box in the details is ticked; untick it and a Break hub is put after the line for you.
 
@@ -86,7 +86,7 @@ A variant always replaces the whole line, never adds to it, so every line the pl
 ## Details and tips
 
 - **Menu text.** A Choice or Hub menu shows each option's name. With *File ▸ Project settings…* ▸ **Menu text on options** ticked, the line an option leads to can have a menu text of its own, with variants, and the menu shows that instead — so an option's wording can change with the world. A wheel's options always have a menu text: see [Characters](characters.md).
-- **Timing.** Under **Timing**, **Duration — seconds** is how long a line stays before the talk goes on by itself; **Pause after** adds a wait after it. Left empty, the line uses the project's defaults — *File ▸ Project settings…* ▸ **Default line duration — seconds** and **Pause after each line — seconds**. With no duration anywhere, the line waits for the player.
+- **Timing** — only while **Voice-over** is ticked in *File ▸ Project settings…*; off, as in a new project, timings are hidden and play mode ignores them, so every line waits for the player. Under **Timing**, **Duration — seconds** is how long a line stays before the talk goes on by itself; **Pause after** adds a wait after it. Left empty, the line uses the project's defaults — *File ▸ Project settings…* ▸ **Default line duration — seconds** and **Pause after each line — seconds**. With no duration anywhere, the line waits for the player.
 - **Markup.** A line can hold a little markup, shown as written on the canvas and as styled text in play mode:
 
   | Written | Means |
@@ -97,7 +97,7 @@ A variant always replaces the whole line, never adds to it, so every line the pl
   | `[pause 0.5]` | a pause, in seconds, before the rest of the line |
 
 - **Game values.** A `{placeholder}` has to be declared first: *Tools ▸ Game values* — it opens in a tab of its own — then **+ New game value**. Give it a [code name](glossary.md#c): what you write between the { } in a line. Then pick its type, text or number, and give it a test value, which play mode shows in its place. Changing a game value's code name later rewrites every `{placeholder}` that uses it.
-- **Conditions and facts in a talk.** A **Condition** node sends the talk down one way or another; an **Execution** node sets facts as the talk passes. Both are on the toolbar; see [Facts, conditions and world states](facts-and-conditions.md).
+- **Conditions and facts in a talk.** A **Condition** node sends the talk down one way or another; an **Execution** node sets facts as the talk passes. Both are in the toolbar's **Logic ▾**; see [Facts, conditions and world states](facts-and-conditions.md).
 - **A dialogue inside a dialogue.** Select some nodes and use *Edit ▸ Restructure ▸ Make dialogue* to give part of a talk a box of its own. It plays exactly as if its lines stood in the dialogue around it.
 - **See it play.** Select a line and press **Shift+F5** — *Play ▸ Play from here* — to play the talk from there in play mode's own window. See [Play mode and the playable HTML file](play-mode.md).
 
